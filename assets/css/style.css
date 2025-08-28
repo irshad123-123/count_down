@@ -1,0 +1,17 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.countDown{
+    height: 100vh;
+    width:100vw;
+    background-color: black;
+    color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 58px;
+  font-family: "Orbitron", sans-serif;
+    /* text-shadow: 0 1px 10px aqua; */
+}
